@@ -1,0 +1,73 @@
+-----------------
+PSSSHHHT - FASE 1
+-----------------
+
+-> PANTALLA INICIO (registro)
+    -Registro Nuevo         ->PANTALLA REGISTRO
+                                -Nombre Usuario
+                                -Contraseña
+                                -Aceptar
+                                -Cancelar
+    -Inicio Sesión            ->PANTALLA INICIO SESIÓN
+                                -Nombre Usuario
+                                -Contraseña
+                                -Aceptar
+                                -Cancelar
+    -Recuperar contraseña    ->PANTALLA RECUPERAR CONTRASEÑA (manda un SMS con un link web para cambiar contraseña)
+                                -Nombre Usuario
+                                -Aceptar        ->PANTALLA DE CONFIRMACIÓN DE SMS ENVIADO
+                                -Cancelar
+                                
+-> PANTALLA INICIO (ya registrado)
+    -Listado de Contactos    
+            -Mandar un 'Pssshhht'
+            -Mandar ubicación (gestión de ubicación del terminal)
+            -Información de Contacto    ->PANTALLA CONTACTO
+                                            -Nombre Completo
+                                            -Foto
+                                            -Eliminar
+                                            -Bloquear
+                                            
+    -Encontrar Amigos         ->(primera vez) PANTALLA PERMISO PARA LEER CONTACTOS
+                                    -Cancelar
+                                    -Aceptar    ->PANTALLA VERIFICACIÓN Nº TELÉFONO
+                                                    -Número de Teléfono
+                                                    -Enviar Verificación
+                                                    -Número Verificación
+                                                    -Aceptar
+                                                    -Cancelar
+                            ->PANTALLA LISTADO DE CONTACTOS
+                                -Contacto ya registrado en la Aplicación
+                                        -Añadir a Contacto Pssshhht
+                                -Contacto no registrado
+                                        -Mandar Invitación (SMS automático, ?WhatsApp, ?Email)
+                                -Añadir Todos los contactos Registrados en la Aplicación
+                                
+    -Añadir                    ->PANTALLA AÑADIR USUARIO
+                                -Nombre Usuario
+                                -? Número de Teléfono
+                                -Aceptar    ->PANTALLA AÑADIDO / PANTALLA NO ENCONTRADO
+                                -Cancelar
+                                
+    -Configuración             -PANTALLA CONFIGURACIÓN
+                                -Editar Perfil            ->PANTALLA PERFIL
+                                                            -Foto
+                                                                -Existente
+                                                                -Cámara
+                                                            -Nombre Completo
+                                                            -Guardar
+                                                            -Cancelar
+                                -Tutorial                ->PANTALLA TUTORIAL (maquetación texto+imágenes)
+                                -Desbloquear Usuarios    ->PANTALLA USUARIOS BLOQUEADOS
+                                                            -Listado de Usuarios
+                                                            -Desbloquear y Añadir a Contactos
+                                -? Configuración de los Avisos     ->PANTALLA CONFIGURACION
+                                                                    -Sonido de Notificación
+                                                                    -Permitir Notificación
+                                -? Historial Pssshhht    ->PANTALLA HISTORIAL
+                                                            -Recuento Enviados
+                                                            -Recuento Recibidos
+                                        
+    -Banner Actualización (ocultable remotamente)    ->PANTALLA ACTUALIZACIÓN
+                                                        -Imagen dinámica(externa) con link a web externa
+                                                        -'X' en esquina superior derecha para Volver

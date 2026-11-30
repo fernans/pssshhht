@@ -1,0 +1,253 @@
+PSSSHHHT
+=========
+
+Elementos necesarios:
+-----------------------
+
+Interfaz gráfica 2D
+Ajustable al tamaño y orientacion (liquida)
+
+Almacenar datos locales privados
+(para guardar datos de configuración, recordar usuario aunque se cierre la app, etc)
+
+Acceso a camara (y/o carrete)
+Para seleccionar y cargar una foto de perfil
+
+Conversion y recorte de imagenes
+Para ajustar la foto a un tamaño concreto para nuestro perfil
+(no enviar fotos de 4k o tamaños variados)
+
+Acceso a lista de contactos
+recibir lista de: nombre y telefono(s)
+
+Acceso a geolocalización
+para enviar coordenadas de origen del push
+
+Embeber mapa de google.maps
+(para mostrar mapa con chincheta dentro de la app)
+[o que se abra un navegador externo con la url]
+
+Envio de SMSs
+para confirmar identidad del telefono e invitar
+Directo desde app (paga el usuario), o por medio de plataforma (paga el cliente)
+- Para confirmar identidad, enviar sms sin mostrar ventana de edición
+- Para enviar invitaciones, enviar sms mostrando ventana de edición (si paga el usuario)
+
+Activación y recepción de Notification Push
+para recibir el contenido del mensaje y mostrar detalle
+(no vale el Local Push)
+
+Envio de Notification Push
+Directo desde app, o por medio de plataforma de terceros
+(si directo, valido para Apple y Google)
+
+Acceso a WhatsApp
+para enviar invitaciones (o propio pssshhht)
+
+Enviar mail
+para enviar invitaciones
+
+
+
+Plataformas de desarrollo:
+-----------------------
+
+Nativo iOS
+SI - interfaz liquida
+SI - datos locales
+SI - camara/carrete
+SI - compresion imagenes
+SI - lista de contactos
+SI - geolocalización
+SI - embeber mapa (o abrir app Mapas)
+SI - envio sms (directo)
+SI - envio mail (abriendo app)
+SI - recibir push
+SI - enviar push (directo)
+?? - acceso whatsapp
+
+Nativo Android
+SI - interfaz liquida
+SI - datos locales
+SI - camara/carrete
+SI - compresion imagenes
+SI - lista de contactos
+SI - geolocalización
+SI - embeber mapa (o abrir app Mapas)
+SI - envio sms (directo)
+SI - envio mail (abriendo app)
+SI - recibir push
+SI - enviar push (directo)
+?? - acceso whatsapp
+
+
+Adobe AIR - AS3 (para iOS y Android)
+SI - interfaz liquida
+SI - datos locales
+SI - camara/carrete
+SI - compresion imagenes
+SI - lista de contactos : https://github.com/freshplanet/ANE-AddressBook
+                          https://github.com/freshplanet/ContactEditor
+SI - geolocalización
+SI - embeber mapa (o abrir app Mapas)
+SI - envio sms (con composer) : http://airnativeextensions.com/extension/com.distriqt.Message (aprox.32e)
+SI - envio mail (directo)
+SI - recibir push : https://github.com/freshplanet/ANE-Push-Notification
+SI - enviar push (directo) : http://airnativeextensions.com/extension/com.distriqt.PushNotifications (aprox.50e)
+SI - acceso whatsapp (abriendo ventana de app)
+
+
+Unity 3D
+?? - interfaz liquida
+?? - datos locales
+?? - camara/carrete
+SI - compresion imagenes
+SI - lista de contactos : https://www.assetstore.unity3d.com/en/#!/content/20885
+?? - geolocalización
+?? - embeber mapa
+?? - envio sms (directo)
+?? - envio mail ()
+?? - recibir push
+?? - enviar push (directo)
+?? - acceso whatsapp
+
+
+Plataformas push externas:
+https://www.pushwoosh.com/	(adobe air + unity)
+https://parse.com/products/push (via curl REST)
+http://www.pushapps.mobi/
+http://openpush.im/
+http://www.buzinga.com.au/buzz/mobile-push-notification-services/
+
+Plataformas SMS externas:
+https://www.twilio.com/sms/pricing	(via REST) [ya usada por CocaCola West Europe]
+https://www.textmagic.com/		(via HTTPS)
+http://www.hqsms.com/			(via HTTPS)
+http://www.smscountry.com/
+http://smsmarketing.org/our-five-favorite-sms-marketing-service-providers/
+https://gigaom.com/2007/03/12/free-sms/
+
+
+
+
+Tareas de desarrollo:
+----------------------
+A.- Nuevo Usuario (user & pass): user=nick, solo letras mayúsculas y numeros (A-Z,0-9) sin espacios, simbolos, etc.
+B.- Recuperar Pass (por SMS) -solo si ya tenemos su numero-
+C.- Inicio Sesion (validar user&pass) -obtener ID interno nuestro-descargar ids contactos a local-
+D.- Listado contactos (ids nuestros guardados en local)
+E.- click - mandar pssshhht
+F.- doble click - mandar pssshhht con ubicacion (1a vez, el S.O. pedirá permiso de acceso a GPS)
+G.- drag izq - pantalla perfil contacto
+      (recibir datos desde server: nombre completo, foto)
+      eliminar contacto (de nuestra lista local, e informar a server)
+      bloquear contacto (informar a server para no recibir de)
+H.- drag der - bloquear/desbloquear (mensaje confirmacion)
+I.- importar contactos
+      validar telefono - pedir numero, enviar SMS con codigo, comprobar codigo (guardar en servidor)
+J.-   lista de contactos (enviar a servidor para cotejar y obtener ids contactos)
+        ya usa pssshhht - boton agregar a lista (guardar en local y guardar en servidor)
+        agregar todos (guardar en local y guardar en servidor)
+K.-     no usa pssshhht - mandar invitacion (SMS / mail / whatsapp)
+L.- añadir usuario
+      pedir user(nick) o num telefono
+      enviar a servidor para buscar (devolver id, nombre completo, foto)
+      mostrar resultado (si encontrado) y boton de agregar (guardar en local, guardar en servidor)
+M.- configuración
+      lista de bloqueados (de lista local)
+        desbloquear / eliminar contacto (de lista local, e informar a server)
+N.-   editar perfil
+        nombre completo
+        foto (de camara o carrete)
+        guardar/volver (enviar foto y nombre a server)
+O.-   tutorial
+        serie de imagenes pasando pagina en scroll horizontal.
+P.-   historial
+        num. mensajes enviados, num.mensajes recibidos (dato recibido desde server)
+Q.-   configuracion avisos
+        sonido de notificación (? seleccionar entre los propuestos por el S.O.)
+        permitir notificación (?? configurable desde panel del S.O.)
+R.- banner
+      consultar a server 1 vez al dia (url banner, url imagen, url enlace)
+      mostrar banner, imagen a pantalla completa (con boton cerrar), y saltar al enlace
+S.- click en Push recibido
+      si normal, nada
+      si con ubicacion, abrir mapa (embebido en app, en aplicacion Mapas, en navegador web)
+T.- Interfaz 100% liquida (adaptable a tamaño de pantalla y orientación)
+
+Estimación coste en tiempos:
+-------------------------------
+SERVIDOR:
+(servidor PHP, Base de Datos y conexiones a servicios externos de Push y SMS)
+A=1d
+B=1d *
+C=1d
+D=0
+E=1d *
+F=0d (incluido en E)
+G=2d
+H=0d (incluido en G)
+I=0
+J=1d
+K=1d
+L=1d
+M=0d (incluido en G)
+N=1d
+O=0
+P=0d (incluido en G)
+Q=0
+R=1d
+S=0
+T=0
+(+1d por primer uso de servicio SMS)
+(+1d por primer uso de servicio Push) (envio)
+TOTAL: 13d
+
+APLICACION: (iOS y Android)
+(con Adobe AIR)
+A=2d
+B=1d
+C=1d
+D=1d
+E=2d *
+F=0 (incluido en E)
+G=2d
+H=0 (incluido en G)
+I=3d *
+J=2d
+K=1d
+L=1d
+M=1d
+N=2d
+O=0.5d
+P=0.5d
+Q=2d (comprobar acceso a sonidos de sistema)
+R=1d
+S=1d *
+T=3d
+(+1d por primer uso de servicio SMS desde App)
+(+1d por primer uso de servicio Push) (registro)
+(+1d por primer uso de servicio Push) (evento al recibir)
+TOTAL: 30d
+
+
+
+Propuesta: (para reducir tiempos)
+------------------------------------
+Incluir solo:
+A B C D E F G - I J - - - N O P - R - T 
+2+1+1+1+2  +2  +3+2      +2 +1   +1      = 18 : Coste App (Adobe AIR):
+1+1+1+0+1  +2   0 1       1 0 0   1      =  9 : Servidor PHP
+se descartaria:
+  bloquear usuarios,	     [no bloquear usuarios]
+  buscar por nick/telefono,  [solo usar contactos en la agenda]
+  enviar invitaciones,       [no enviar invitaciones]
+  configurar sonidos,        [dejar sonido por defecto]
+  abrir mapa,	             [abrir siempre enlace en navegador]
+  interfaz 100% liquida      [orientacione vertical con proporcion fija]
+[para llegar a tiempo, necesitariamos empezar el dia: 5 de enero]
+[por seguridad, trabajar tambien 1 o 2 fines de semana]
+
+(no se que mas quitar para llegar a tiempo, sin que sea algo que requieran 100%)
+
+

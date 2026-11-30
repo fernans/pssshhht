@@ -1,0 +1,441 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 46;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		EDFAC7FD1A67E52900404A94 /* main.m in Sources */ = {isa = PBXBuildFile; fileRef = EDFAC7FC1A67E52900404A94 /* main.m */; };
+		EDFAC8001A67E52900404A94 /* AppDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = EDFAC7FF1A67E52900404A94 /* AppDelegate.m */; };
+		EDFAC8031A67E52900404A94 /* ViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = EDFAC8021A67E52900404A94 /* ViewController.m */; };
+		EDFAC8061A67E52900404A94 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = EDFAC8041A67E52900404A94 /* Main.storyboard */; };
+		EDFAC8081A67E52900404A94 /* Images.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = EDFAC8071A67E52900404A94 /* Images.xcassets */; };
+		EDFAC80B1A67E52900404A94 /* LaunchScreen.xib in Resources */ = {isa = PBXBuildFile; fileRef = EDFAC8091A67E52900404A94 /* LaunchScreen.xib */; };
+		EDFAC8171A67E52900404A94 /* ContactManagerXcodeTestTests.m in Sources */ = {isa = PBXBuildFile; fileRef = EDFAC8161A67E52900404A94 /* ContactManagerXcodeTestTests.m */; };
+		EDFAC8211A67E5EA00404A94 /* AddressBook.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = EDFAC8201A67E5EA00404A94 /* AddressBook.framework */; };
+		EDFAC8231A67E62200404A94 /* AddressBookUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = EDFAC8221A67E62200404A94 /* AddressBookUI.framework */; };
+		EDFAC8251A67E68300404A94 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = EDFAC8241A67E68300404A94 /* Foundation.framework */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		EDFAC8111A67E52900404A94 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = EDFAC7EF1A67E52800404A94 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = EDFAC7F61A67E52800404A94;
+			remoteInfo = ContactManagerXcodeTest;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		EDFAC7F71A67E52800404A94 /* ContactManagerXcodeTest.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ContactManagerXcodeTest.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		EDFAC7FB1A67E52900404A94 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		EDFAC7FC1A67E52900404A94 /* main.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = main.m; sourceTree = "<group>"; };
+		EDFAC7FE1A67E52900404A94 /* AppDelegate.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = AppDelegate.h; sourceTree = "<group>"; };
+		EDFAC7FF1A67E52900404A94 /* AppDelegate.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = AppDelegate.m; sourceTree = "<group>"; };
+		EDFAC8011A67E52900404A94 /* ViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = ViewController.h; sourceTree = "<group>"; };
+		EDFAC8021A67E52900404A94 /* ViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = ViewController.m; sourceTree = "<group>"; };
+		EDFAC8051A67E52900404A94 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		EDFAC8071A67E52900404A94 /* Images.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Images.xcassets; sourceTree = "<group>"; };
+		EDFAC80A1A67E52900404A94 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.xib; name = Base; path = Base.lproj/LaunchScreen.xib; sourceTree = "<group>"; };
+		EDFAC8101A67E52900404A94 /* ContactManagerXcodeTestTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = ContactManagerXcodeTestTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		EDFAC8151A67E52900404A94 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		EDFAC8161A67E52900404A94 /* ContactManagerXcodeTestTests.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = ContactManagerXcodeTestTests.m; sourceTree = "<group>"; };
+		EDFAC8201A67E5EA00404A94 /* AddressBook.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = AddressBook.framework; path = System/Library/Frameworks/AddressBook.framework; sourceTree = SDKROOT; };
+		EDFAC8221A67E62200404A94 /* AddressBookUI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = AddressBookUI.framework; path = System/Library/Frameworks/AddressBookUI.framework; sourceTree = SDKROOT; };
+		EDFAC8241A67E68300404A94 /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = System/Library/Frameworks/Foundation.framework; sourceTree = SDKROOT; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		EDFAC7F41A67E52800404A94 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				EDFAC8251A67E68300404A94 /* Foundation.framework in Frameworks */,
+				EDFAC8231A67E62200404A94 /* AddressBookUI.framework in Frameworks */,
+				EDFAC8211A67E5EA00404A94 /* AddressBook.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		EDFAC80D1A67E52900404A94 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		EDFAC7EE1A67E52800404A94 = {
+			isa = PBXGroup;
+			children = (
+				EDFAC8241A67E68300404A94 /* Foundation.framework */,
+				EDFAC8221A67E62200404A94 /* AddressBookUI.framework */,
+				EDFAC8201A67E5EA00404A94 /* AddressBook.framework */,
+				EDFAC7F91A67E52800404A94 /* ContactManagerXcodeTest */,
+				EDFAC8131A67E52900404A94 /* ContactManagerXcodeTestTests */,
+				EDFAC7F81A67E52800404A94 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		EDFAC7F81A67E52800404A94 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				EDFAC7F71A67E52800404A94 /* ContactManagerXcodeTest.app */,
+				EDFAC8101A67E52900404A94 /* ContactManagerXcodeTestTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		EDFAC7F91A67E52800404A94 /* ContactManagerXcodeTest */ = {
+			isa = PBXGroup;
+			children = (
+				EDFAC7FE1A67E52900404A94 /* AppDelegate.h */,
+				EDFAC7FF1A67E52900404A94 /* AppDelegate.m */,
+				EDFAC8011A67E52900404A94 /* ViewController.h */,
+				EDFAC8021A67E52900404A94 /* ViewController.m */,
+				EDFAC8041A67E52900404A94 /* Main.storyboard */,
+				EDFAC8071A67E52900404A94 /* Images.xcassets */,
+				EDFAC8091A67E52900404A94 /* LaunchScreen.xib */,
+				EDFAC7FA1A67E52900404A94 /* Supporting Files */,
+			);
+			path = ContactManagerXcodeTest;
+			sourceTree = "<group>";
+		};
+		EDFAC7FA1A67E52900404A94 /* Supporting Files */ = {
+			isa = PBXGroup;
+			children = (
+				EDFAC7FB1A67E52900404A94 /* Info.plist */,
+				EDFAC7FC1A67E52900404A94 /* main.m */,
+			);
+			name = "Supporting Files";
+			sourceTree = "<group>";
+		};
+		EDFAC8131A67E52900404A94 /* ContactManagerXcodeTestTests */ = {
+			isa = PBXGroup;
+			children = (
+				EDFAC8161A67E52900404A94 /* ContactManagerXcodeTestTests.m */,
+				EDFAC8141A67E52900404A94 /* Supporting Files */,
+			);
+			path = ContactManagerXcodeTestTests;
+			sourceTree = "<group>";
+		};
+		EDFAC8141A67E52900404A94 /* Supporting Files */ = {
+			isa = PBXGroup;
+			children = (
+				EDFAC8151A67E52900404A94 /* Info.plist */,
+			);
+			name = "Supporting Files";
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		EDFAC7F61A67E52800404A94 /* ContactManagerXcodeTest */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = EDFAC81A1A67E52900404A94 /* Build configuration list for PBXNativeTarget "ContactManagerXcodeTest" */;
+			buildPhases = (
+				EDFAC7F31A67E52800404A94 /* Sources */,
+				EDFAC7F41A67E52800404A94 /* Frameworks */,
+				EDFAC7F51A67E52800404A94 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = ContactManagerXcodeTest;
+			productName = ContactManagerXcodeTest;
+			productReference = EDFAC7F71A67E52800404A94 /* ContactManagerXcodeTest.app */;
+			productType = "com.apple.product-type.application";
+		};
+		EDFAC80F1A67E52900404A94 /* ContactManagerXcodeTestTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = EDFAC81D1A67E52900404A94 /* Build configuration list for PBXNativeTarget "ContactManagerXcodeTestTests" */;
+			buildPhases = (
+				EDFAC80C1A67E52900404A94 /* Sources */,
+				EDFAC80D1A67E52900404A94 /* Frameworks */,
+				EDFAC80E1A67E52900404A94 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				EDFAC8121A67E52900404A94 /* PBXTargetDependency */,
+			);
+			name = ContactManagerXcodeTestTests;
+			productName = ContactManagerXcodeTestTests;
+			productReference = EDFAC8101A67E52900404A94 /* ContactManagerXcodeTestTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		EDFAC7EF1A67E52800404A94 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastUpgradeCheck = 0610;
+				ORGANIZATIONNAME = cubensis;
+				TargetAttributes = {
+					EDFAC7F61A67E52800404A94 = {
+						CreatedOnToolsVersion = 6.1.1;
+					};
+					EDFAC80F1A67E52900404A94 = {
+						CreatedOnToolsVersion = 6.1.1;
+						TestTargetID = EDFAC7F61A67E52800404A94;
+					};
+				};
+			};
+			buildConfigurationList = EDFAC7F21A67E52800404A94 /* Build configuration list for PBXProject "ContactManagerXcodeTest" */;
+			compatibilityVersion = "Xcode 3.2";
+			developmentRegion = English;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = EDFAC7EE1A67E52800404A94;
+			productRefGroup = EDFAC7F81A67E52800404A94 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				EDFAC7F61A67E52800404A94 /* ContactManagerXcodeTest */,
+				EDFAC80F1A67E52900404A94 /* ContactManagerXcodeTestTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		EDFAC7F51A67E52800404A94 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				EDFAC8061A67E52900404A94 /* Main.storyboard in Resources */,
+				EDFAC80B1A67E52900404A94 /* LaunchScreen.xib in Resources */,
+				EDFAC8081A67E52900404A94 /* Images.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		EDFAC80E1A67E52900404A94 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		EDFAC7F31A67E52800404A94 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				EDFAC8031A67E52900404A94 /* ViewController.m in Sources */,
+				EDFAC8001A67E52900404A94 /* AppDelegate.m in Sources */,
+				EDFAC7FD1A67E52900404A94 /* main.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		EDFAC80C1A67E52900404A94 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				EDFAC8171A67E52900404A94 /* ContactManagerXcodeTestTests.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		EDFAC8121A67E52900404A94 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = EDFAC7F61A67E52800404A94 /* ContactManagerXcodeTest */;
+			targetProxy = EDFAC8111A67E52900404A94 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin PBXVariantGroup section */
+		EDFAC8041A67E52900404A94 /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				EDFAC8051A67E52900404A94 /* Base */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+		EDFAC8091A67E52900404A94 /* LaunchScreen.xib */ = {
+			isa = PBXVariantGroup;
+			children = (
+				EDFAC80A1A67E52900404A94 /* Base */,
+			);
+			name = LaunchScreen.xib;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		EDFAC8181A67E52900404A94 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++0x";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Developer";
+				COPY_PHASE_STRIP = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu99;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 8.1;
+				MTL_ENABLE_DEBUG_INFO = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		EDFAC8191A67E52900404A94 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++0x";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Developer";
+				COPY_PHASE_STRIP = YES;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu99;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 8.1;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		EDFAC81B1A67E52900404A94 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				INFOPLIST_FILE = ContactManagerXcodeTest/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+			};
+			name = Debug;
+		};
+		EDFAC81C1A67E52900404A94 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				INFOPLIST_FILE = ContactManagerXcodeTest/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+			};
+			name = Release;
+		};
+		EDFAC81E1A67E52900404A94 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				FRAMEWORK_SEARCH_PATHS = (
+					"$(SDKROOT)/Developer/Library/Frameworks",
+					"$(inherited)",
+				);
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				INFOPLIST_FILE = ContactManagerXcodeTestTests/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/ContactManagerXcodeTest.app/ContactManagerXcodeTest";
+			};
+			name = Debug;
+		};
+		EDFAC81F1A67E52900404A94 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				FRAMEWORK_SEARCH_PATHS = (
+					"$(SDKROOT)/Developer/Library/Frameworks",
+					"$(inherited)",
+				);
+				INFOPLIST_FILE = ContactManagerXcodeTestTests/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/ContactManagerXcodeTest.app/ContactManagerXcodeTest";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		EDFAC7F21A67E52800404A94 /* Build configuration list for PBXProject "ContactManagerXcodeTest" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				EDFAC8181A67E52900404A94 /* Debug */,
+				EDFAC8191A67E52900404A94 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		EDFAC81A1A67E52900404A94 /* Build configuration list for PBXNativeTarget "ContactManagerXcodeTest" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				EDFAC81B1A67E52900404A94 /* Debug */,
+				EDFAC81C1A67E52900404A94 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+		};
+		EDFAC81D1A67E52900404A94 /* Build configuration list for PBXNativeTarget "ContactManagerXcodeTestTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				EDFAC81E1A67E52900404A94 /* Debug */,
+				EDFAC81F1A67E52900404A94 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = EDFAC7EF1A67E52800404A94 /* Project object */;
+}

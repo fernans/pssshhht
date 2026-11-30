@@ -1,0 +1,26 @@
+# OS and editor junk
+.DS_Store
+Thumbs.db
+desktop.ini
+._*
+*.log
+*.tmp
+*.temp
+~*
+
+# Xcode user-local data
+xcuserdata/
+*.mode1v3
+*.mode2v3
+*.pbxuser
+
+# Nested copies of other projects
+Copia de */
+Backup_old/
+
+# Signing material (private keys and provisioning profiles)
+ios_certs/
+*.p12
+*.pfx
+*.mobileprovision
+*.certSigningRequest

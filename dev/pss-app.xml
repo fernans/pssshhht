@@ -1,0 +1,191 @@
+<?xml version="1.0" encoding="utf-8" standalone="no" ?>
+<!-- 
+	Usage:
+
+	To localize the description, use the following format for the description element.
+	<description>
+	<text xml:lang="en">English App description goes here</text>
+	<text xml:lang="fr">French App description goes here</text>
+	<text xml:lang="ja">Japanese App description goes here</text>
+	</description>
+
+	To localize the name, use the following format for the name element.
+	<name>
+	<text xml:lang="en">English App name goes here</text>
+	<text xml:lang="fr">French App name goes here</text>
+	<text xml:lang="ja">Japanese App name goes here</text>
+	</name>
+-->
+<application xmlns="http://ns.adobe.com/air/application/16.0">
+  <id>Pssshhht</id>
+  <versionNumber>1.0</versionNumber>
+  <filename>pss</filename>
+  <description/>
+  <name>pss</name>
+  <copyright/>
+  <initialWindow>
+    <content>pss.swf</content>
+    <systemChrome>standard</systemChrome>
+    <transparent>false</transparent>
+    <visible>true</visible>
+    <fullScreen>true</fullScreen>
+    <aspectRatio>portrait</aspectRatio>
+    <renderMode>auto</renderMode>
+    <autoOrients>false</autoOrients></initialWindow>
+  <icon/>
+  <customUpdateUI>false</customUpdateUI>
+  <allowBrowserInvocation>false</allowBrowserInvocation>
+  <iPhone>
+    <InfoAdditions><![CDATA[
+  <key>UIDeviceFamily</key>
+  <array>
+    <string>1</string>
+    <string>2</string>
+  </array>
+  <key>Pushwoosh_APPID</key>
+  <string>XXX-XXX-XXX</string> <!-- api-id -->
+]]></InfoAdditions>
+	   <Entitlements>
+            <![CDATA[
+			<key>aps-environment</key>
+			<string>development</string>
+            ]]>
+        </Entitlements>  
+    <requestedDisplayResolution>high</requestedDisplayResolution>
+  </iPhone>
+  
+  <versionLabel/>
+  
+  
+  
+  <android>
+    <manifestAdditions>
+<![CDATA[
+            <manifest android:installLocation="auto">
+                <application>
+                    <meta-data android:name="PW_APPID" android:value="XXX-XXX-XXX" /> <!-- api-id -->
+                    <meta-data android:name="PW_PROJECT_ID" android:value="XXX-XXX-XXX" /> <!-- project id -->
+                    <meta-data android:name="PW_BROADCAST_PUSH" android:value="true" />
+                 
+                    <receiver
+                            android:name="com.google.android.gcm.GCMBroadcastReceiver"
+                            android:permission="com.google.android.c2dm.permission.SEND">
+                        <intent-filter>
+                            <!-- Bekommt die aktuelle Nachrichten. -->
+                            <action android:name="com.google.android.c2dm.intent.RECEIVE"/>
+                            <!-- Bekommt die ID der Anmeldung. -->
+                            <action android:name="com.google.android.c2dm.intent.REGISTRATION"/>
+                            <category android:name="air.Pssshhht"/>
+                        </intent-filter>
+                    </receiver>
+                     
+                    <activity android:name="com.arellomobile.android.push.PushWebview"/>
+                    <activity android:name="com.arellomobile.android.push.MessageActivity"/>
+                    <activity android:name="com.arellomobile.android.push.PushHandlerActivity"/>
+                    <activity android:name="com.pushwoosh.nativeExtensions.PushActivity">
+                        <intent-filter>
+                            <action android:name="air.Pssshhht.MESSAGE"/>
+                            <category android:name="android.intent.category.DEFAULT"/>
+                        </intent-filter>
+                    </activity>
+                     
+                    <service android:name="com.arellomobile.android.push.PushGCMIntentService"/>
+                    <receiver android:name="com.arellomobile.android.push.AlarmReceiver"></receiver>
+ 
+                </application>
+ 
+                <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
+                <uses-permission android:name="android.permission.READ_PHONE_STATE"/>
+                  
+                 <!--library-->
+                 <uses-permission android:name="android.permission.READ_PHONE_STATE"/>
+                  
+                 <!-- GCM connects to Google Services. -->
+                 <uses-permission android:name="android.permission.INTERNET"/>
+                  
+                 <!-- GCM requires a Google account. -->
+                 <uses-permission android:name="android.permission.GET_ACCOUNTS"/>
+                  
+                 <!-- Keeps the processor from sleeping when a message is received. -->
+                 <uses-permission android:name="android.permission.WAKE_LOCK"/>
+                  
+                 <!--
+                  Creates a custom permission so only this app can receive its messages.
+                  
+                  NOTE: the permission *must* be called PACKAGE.permission.C2D_MESSAGE,
+                        where PACKAGE is the application's package name.
+                 -->
+                 <permission
+                         android:name="air.Pssshhht.permission.C2D_MESSAGE"
+                         android:protectionLevel="signature"/>
+                 <uses-permission
+                         android:name="air.Pssshhht.permission.C2D_MESSAGE"/>
+                  
+                 <!-- This app has permission to register and receive data message. -->
+                 <uses-permission
+                         android:name="com.google.android.c2dm.permission.RECEIVE"/>
+                  
+                 <!-- GCM requires Android SDK version 2.2 (API level 8 ) or above. -->
+                 <!-- The targetSdkVersion is optional, but it's always a good practice
+                      to target higher versions. -->
+                 <uses-sdk android:minSdkVersion="8" android:targetSdkVersion="16"/>
+                                     
+            </manifest>
+             
+        ]]>
+    </manifestAdditions>
+  </android>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  <extensions>
+    <extensionID>com.pushwoosh.PushNotification</extensionID>
+    <extensionID>pl.mllr.extensions.contactEditor</extensionID>
+  </extensions>
+</application>
